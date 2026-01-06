@@ -1,3 +1,3 @@
-# Jeevesdropper
+# Jamie
 
-Your butler that listens in on your conversations and searches up the answers to your questions.
+Pull that up Jamie! Listens to your conversations and searches up relevant research.
